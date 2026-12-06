@@ -124,4 +124,4 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and
 
 ## Licence
 
-The code is [MIT](LICENSE). The **pictures of Spot are not**: the author keeps all rights to them. Most portraits are AI-generated from photos of him. The fonts (Caveat, Fraunces, Inter) load from Google Fonts under the SIL Open Font License. See [NOTICE](NOTICE).
+The code is [MIT](LICENSE). The pictures of Spot are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): reuse them freely if you credit Lucas Van De Weerd and share alike. They are all collected in the [Spot gallery](https://gitguy268.github.io/spot-gallery/). Most portraits are AI-generated from photos of him. The fonts (Caveat, Fraunces, Inter) load from Google Fonts under the SIL Open Font License. See [NOTICE](NOTICE).
