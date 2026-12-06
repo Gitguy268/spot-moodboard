@@ -1,8 +1,10 @@
 Spot moodboard is MIT licensed, see LICENSE. The MIT licence covers the code only.
 
 Pictures (assets/img, assets/thumb, docs/):
-- All pictures of Spot are Copyright (c) 2026 Lucas Van De Weerd, all rights reserved. They are
-  not covered by the MIT licence and may not be reused without permission.
+- All pictures of Spot are Copyright (c) 2026 Lucas Van De Weerd and licensed under the Creative
+  Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0,
+  https://creativecommons.org/licenses/by-sa/4.0/), not under the MIT licence. Credit Lucas Van De Weerd and
+  link https://gitguy268.github.io/spot-gallery/, where all of them are collected.
 - Most portraits are AI-generated from photos of the real dog. The screenshots come from the
   author's own MIT-licensed projects: spot-light, spot-light-hd, spot-screensaver and spot-cli.
 - Before publishing, every picture was stripped of all metadata (EXIF, XMP, IPTC, C2PA) and
