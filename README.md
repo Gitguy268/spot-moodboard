@@ -19,9 +19,7 @@
 
 Spot is a two-year-old black labrador with a red collar. This page collects 40 pictures of him: portraits in blankets and Christmas jumpers, a few illustrations, and screenshots from the games and the screensaver he stars in. Pick one of three looks, filter by mood, drag pictures around, and open any one to see and copy its colours.
 
-<!-- live-links -->
 **Live:** [gitguy268.github.io/spot-moodboard](https://gitguy268.github.io/spot-moodboard/) · [spot-moodboard.vercel.app](https://spot-moodboard.vercel.app)
-<!-- /live-links -->
 
 ## Open it
 
